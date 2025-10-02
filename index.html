@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="모던한 개인 포트폴리오 웹사이트">
+    <title>Portfolio - 나의 포트폴리오</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#home">Just Do Eat!</a>
+            </div>
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#projects" class="nav-link">프로젝트</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        
+        <!-- Code Elements Decoration -->
+        <div class="code-decoration code-block-1">&lt;html&gt;</div>
+        <div class="code-decoration code-block-2">function() { }</div>
+        <div class="code-decoration code-block-3">const app = () =&gt;</div>
+        <div class="code-decoration code-block-4">&lt;/div&gt;</div>
+        <div class="code-decoration code-block-5">{ color: '#667eea' }</div>
+        <div class="code-decoration code-block-6">import React from 'react'</div>
+        
+        <!-- Laptop Illustration -->
+        <div class="laptop-container">
+            <svg class="laptop-svg" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+                    </linearGradient>
+                    <linearGradient id="laptopGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" style="stop-color:#64748b;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#475569;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                
+                <!-- Laptop Base -->
+                <rect x="50" y="480" width="700" height="15" fill="#334155" rx="3"/>
+                <polygon points="50,480 750,480 720,495 80,495" fill="url(#laptopGrad)"/>
+                
+                <!-- Screen Bezel -->
+                <rect x="120" y="80" width="560" height="400" fill="#1e293b" rx="8"/>
+                
+                <!-- Screen -->
+                <rect x="140" y="100" width="520" height="360" fill="url(#screenGrad)" rx="4"/>
+                
+                <!-- Code on Screen -->
+                <text x="160" y="130" font-family="monospace" font-size="14" fill="#6366f1">&lt;!DOCTYPE html&gt;</text>
+                <text x="160" y="155" font-family="monospace" font-size="14" fill="#8b5cf6">&lt;html lang="ko"&gt;</text>
+                <text x="180" y="180" font-family="monospace" font-size="14" fill="#ec4899">&lt;head&gt;</text>
+                <text x="200" y="205" font-family="monospace" font-size="14" fill="#10b981">&lt;title&gt;</text>
+                <text x="260" y="205" font-family="monospace" font-size="14" fill="#f59e0b">Portfolio</text>
+                <text x="350" y="205" font-family="monospace" font-size="14" fill="#10b981">&lt;/title&gt;</text>
+                <text x="180" y="230" font-family="monospace" font-size="14" fill="#ec4899">&lt;/head&gt;</text>
+                <text x="180" y="255" font-family="monospace" font-size="14" fill="#8b5cf6">&lt;body&gt;</text>
+                <text x="200" y="280" font-family="monospace" font-size="14" fill="#6366f1">&lt;h1&gt;</text>
+                <text x="250" y="280" font-family="monospace" font-size="14" fill="#ffffff">안진호</text>
+                <text x="330" y="280" font-family="monospace" font-size="14" fill="#6366f1">&lt;/h1&gt;</text>
+                
+                <!-- JavaScript Code -->
+                <text x="200" y="315" font-family="monospace" font-size="14" fill="#a78bfa">const</text>
+                <text x="260" y="315" font-family="monospace" font-size="14" fill="#60a5fa"> developer</text>
+                <text x="370" y="315" font-family="monospace" font-size="14" fill="#ffffff"> = {</text>
+                <text x="220" y="340" font-family="monospace" font-size="14" fill="#34d399">name:</text>
+                <text x="280" y="340" font-family="monospace" font-size="14" fill="#fbbf24"> '안진호'</text>
+                <text x="220" y="365" font-family="monospace" font-size="14" fill="#34d399">role:</text>
+                <text x="280" y="365" font-family="monospace" font-size="14" fill="#fbbf24"> 'Web Developer'</text>
+                <text x="200" y="390" font-family="monospace" font-size="14" fill="#ffffff">}</text>
+                
+                <!-- Cursor Blink -->
+                <rect class="cursor-blink" x="230" y="393" width="10" height="15" fill="#6366f1" opacity="0.8"/>
+                
+                <!-- Camera -->
+                <circle cx="400" cy="90" r="4" fill="#475569"/>
+                
+                <!-- Keyboard Area -->
+                <rect x="120" y="485" width="560" height="3" fill="#1e293b" opacity="0.3"/>
+            </svg>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">
+                안녕하세요,<br>
+                <span class="highlight">안진호</span>입니다
+            </h1>
+            <p class="hero-description">
+                혁신적인 웹 경험을 만들어가는 개발자입니다.<br>
+                디자인과 기술의 완벽한 조화를 추구합니다.
+            </p>
+            <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">프로젝트</h2>
+            <p class="section-subtitle">최근 작업한 프로젝트들을 소개합니다</p>
+            
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="project1bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <!-- Background -->
+                            <rect width="600" height="400" fill="url(#project1bg)"/>
+                            
+                            <!-- Browser Window -->
+                            <rect x="80" y="60" width="440" height="280" fill="white" rx="8"/>
+                            <rect x="80" y="60" width="440" height="30" fill="#f1f5f9" rx="8"/>
+                            <circle cx="100" cy="75" r="5" fill="#ef4444"/>
+                            <circle cx="120" cy="75" r="5" fill="#f59e0b"/>
+                            <circle cx="140" cy="75" r="5" fill="#10b981"/>
+                            
+                            <!-- Shopping Cart Icon -->
+                            <path d="M 220 140 L 240 140 L 260 200 L 340 200 L 360 160 L 240 160" stroke="#667eea" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="270" cy="220" r="8" fill="#667eea"/>
+                            <circle cx="330" cy="220" r="8" fill="#667eea"/>
+                            
+                            <!-- Product Cards -->
+                            <rect x="110" y="250" width="80" height="60" fill="#e0e7ff" rx="4"/>
+                            <rect x="210" y="250" width="80" height="60" fill="#e0e7ff" rx="4"/>
+                            <rect x="310" y="250" width="80" height="60" fill="#e0e7ff" rx="4"/>
+                            <rect x="410" y="250" width="80" height="60" fill="#e0e7ff" rx="4"/>
+                            
+                            <!-- Price Tags -->
+                            <text x="150" y="295" font-family="Arial" font-size="18" fill="#667eea" font-weight="bold" text-anchor="middle">$</text>
+                            <text x="250" y="295" font-family="Arial" font-size="18" fill="#667eea" font-weight="bold" text-anchor="middle">$</text>
+                            <text x="350" y="295" font-family="Arial" font-size="18" fill="#667eea" font-weight="bold" text-anchor="middle">$</text>
+                            <text x="450" y="295" font-family="Arial" font-size="18" fill="#667eea" font-weight="bold" text-anchor="middle">$</text>
+                        </svg>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">E-커머스 플랫폼</h3>
+                        <p class="project-description">
+                            React와 Node.js를 활용한 모던한 전자상거래 플랫폼. 
+                            실시간 재고 관리와 결제 시스템을 구현했습니다.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                        <a href="#" class="project-link">자세히 보기 →</a>
+                    </div>
+                </article>
+
+                <!-- Project Card 2 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="project2bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <!-- Background -->
+                            <rect width="600" height="400" fill="url(#project2bg)"/>
+                            
+                            <!-- Kanban Board -->
+                            <rect x="60" y="60" width="480" height="280" fill="white" rx="12"/>
+                            
+                            <!-- Column 1: To Do -->
+                            <rect x="80" y="80" width="130" height="240" fill="#f1f5f9" rx="8"/>
+                            <text x="145" y="105" font-family="Arial" font-size="14" fill="#1e293b" font-weight="bold" text-anchor="middle">To Do</text>
+                            <rect x="90" y="120" width="110" height="50" fill="white" rx="6" stroke="#06b6d4" stroke-width="2"/>
+                            <rect x="90" y="180" width="110" height="50" fill="white" rx="6" stroke="#06b6d4" stroke-width="2"/>
+                            <rect x="90" y="240" width="110" height="50" fill="white" rx="6" stroke="#06b6d4" stroke-width="2"/>
+                            
+                            <!-- Column 2: In Progress -->
+                            <rect x="235" y="80" width="130" height="240" fill="#f1f5f9" rx="8"/>
+                            <text x="300" y="105" font-family="Arial" font-size="14" fill="#1e293b" font-weight="bold" text-anchor="middle">Progress</text>
+                            <rect x="245" y="120" width="110" height="50" fill="white" rx="6" stroke="#f59e0b" stroke-width="2"/>
+                            <rect x="245" y="180" width="110" height="50" fill="white" rx="6" stroke="#f59e0b" stroke-width="2"/>
+                            
+                            <!-- Column 3: Done -->
+                            <rect x="390" y="80" width="130" height="240" fill="#f1f5f9" rx="8"/>
+                            <text x="455" y="105" font-family="Arial" font-size="14" fill="#1e293b" font-weight="bold" text-anchor="middle">Done</text>
+                            <rect x="400" y="120" width="110" height="50" fill="white" rx="6" stroke="#10b981" stroke-width="2"/>
+                            
+                            <!-- Checkmarks in Done column -->
+                            <path d="M 425 135 L 435 145 L 455 125" stroke="#10b981" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">태스크 관리 앱</h3>
+                        <p class="project-description">
+                            팀 협업을 위한 직관적인 태스크 관리 애플리케이션. 
+                            드래그 앤 드롭과 실시간 동기화 기능을 제공합니다.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Tailwind</span>
+                        </div>
+                        <a href="#" class="project-link">자세히 보기 →</a>
+                    </div>
+                </article>
+
+                <!-- Project Card 3 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="project3bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <!-- Background -->
+                            <rect width="600" height="400" fill="url(#project3bg)"/>
+                            
+                            <!-- Multiple Device Mockups -->
+                            <!-- Desktop -->
+                            <rect x="100" y="80" width="240" height="160" fill="#1e293b" rx="4"/>
+                            <rect x="110" y="90" width="220" height="140" fill="white" rx="2"/>
+                            <rect x="100" y="240" width="240" height="8" fill="#475569" rx="2"/>
+                            
+                            <!-- Tablet -->
+                            <rect x="360" y="120" width="140" height="190" fill="#1e293b" rx="8"/>
+                            <rect x="370" y="130" width="120" height="170" fill="white" rx="2"/>
+                            <circle cx="430" cy="125" r="2" fill="#64748b"/>
+                            
+                            <!-- Mobile -->
+                            <rect x="130" y="270" width="80" height="110" fill="#1e293b" rx="8"/>
+                            <rect x="138" y="278" width="64" height="94" fill="white" rx="2"/>
+                            <circle cx="170" cy="275" r="2" fill="#64748b"/>
+                            
+                            <!-- Layout Elements on Desktop -->
+                            <rect x="120" y="100" width="180" height="15" fill="#e0e7ff" rx="2"/>
+                            <rect x="120" y="125" width="80" height="60" fill="#ddd6fe" rx="2"/>
+                            <rect x="210" y="125" width="90" height="60" fill="#ddd6fe" rx="2"/>
+                            <rect x="120" y="195" width="180" height="25" fill="#c4b5fd" rx="2"/>
+                            
+                            <!-- Code Brackets -->
+                            <text x="380" y="90" font-family="monospace" font-size="32" fill="white" opacity="0.3">&lt;/&gt;</text>
+                            <text x="480" y="300" font-family="monospace" font-size="28" fill="white" opacity="0.3">{ }</text>
+                        </svg>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">포트폴리오 빌더</h3>
+                        <p class="project-description">
+                            개발자와 디자이너를 위한 포트폴리오 제작 도구. 
+                            템플릿 기반으로 쉽고 빠르게 포트폴리오를 만들 수 있습니다.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Vercel</span>
+                        </div>
+                        <a href="#" class="project-link">자세히 보기 →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">연락하기</h2>
+            <p class="section-subtitle">프로젝트 의뢰나 협업 제안을 기다립니다</p>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>새로운 프로젝트나 아이디어가 있으신가요? 언제든지 연락주세요!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 8L10.89 13.26C11.23 13.47 11.61 13.59 12 13.59C12.39 13.59 12.77 13.47 13.11 13.26L21 8M5 19H19C19.5304 19 20.0391 18.7893 20.4142 18.4142C20.7893 18.0391 21 17.5304 21 17V7C21 6.46957 20.7893 5.96086 20.4142 5.58579C20.0391 5.21071 19.5304 5 19 5H5C4.46957 5 3.96086 5.21071 3.58579 5.58579C3.21071 5.96086 3 6.46957 3 7V17C3 17.5304 3.21071 18.0391 3.58579 18.4142C3.96086 18.7893 4.46957 19 5 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>your.email@example.com</span>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 5C3 3.89543 3.89543 3 5 3H9.27924C9.70967 3 10.0957 3.27543 10.2368 3.68377L11.7376 8.17721C11.8944 8.62541 11.7105 9.12158 11.3158 9.36535L9.04895 10.7792C10.0331 12.9032 11.5927 14.4628 13.7167 15.4469L15.1305 13.1801C15.3743 12.7854 15.8705 12.6015 16.3187 12.7583L20.8121 14.2591C21.2205 14.4002 21.4959 14.7862 21.4959 15.2167V19.4959C21.4959 20.6005 20.6005 21.4959 19.4959 21.4959H18.9959C10.1594 21.4959 2.99591 14.3324 2.99591 5.49591V5C2.99591 3.89543 3.89134 3 4.99591 3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>+82 10-1234-5678</span>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Seoul, South Korea</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">이름</label>
+                        <input type="text" id="name" name="name" required placeholder="홍길동">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">이메일</label>
+                        <input type="email" id="email" name="email" required placeholder="example@email.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">제목</label>
+                        <input type="text" id="subject" name="subject" required placeholder="프로젝트 의뢰">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">메시지</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="메시지를 입력해주세요..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block">메시지 보내기</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Portfolio. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="GitHub">GitHub</a>
+                    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" aria-label="Twitter">Twitter</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
